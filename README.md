@@ -1,9 +1,32 @@
-# Collage
+<p align="center"><img src="screens/collage-icon.svg" width="96" height="96" alt="Collage icon"></p>
 
-Make beautiful photo collages on your Android phone: grids, freestyle scrapbooks, shapes and photo strips, with text, stickers, drawing, filters and animated video or GIF export. Private by design: no adverts, no analytics, no tracking, and no internet access at all.
+<h1 align="center">Collage</h1>
 
-**Download and details:** https://torusapps.com/collage/
+<p align="center"><b>Photo collages, private by design.</b><br>A free Android app. No adverts, no tracking, no internet access.</p>
 
-This repository holds the release files. The source code is private.
+<p align="center"><a href="https://torusapps.com/collage/"><b>Download Collage APK</b></a> &nbsp;·&nbsp; <a href="https://torusapps.com/apps/">All Torus apps</a> &nbsp;·&nbsp; <a href="https://torusapps.com/privacy/">Privacy policy</a></p>
 
-Developed by Jonathan Jackson.
+<p align="center"><img src="screens/collage-1.webp" width="220" alt="Collage screen 1"> <img src="screens/collage-2.webp" width="220" alt="Collage screen 2"> <img src="screens/collage-3.webp" width="220" alt="Collage screen 3"></p>
+
+## About Collage
+
+Collage turns your photos into grids, freestyle scrapbooks, heart and star shapes or photo strips, with text, stickers, drawing, filters and 24 templates, then saves them as pictures, PDFs, videos or GIFs. It has no internet access at all.
+
+## Download the Collage APK
+
+- **Official download:** [torusapps.com/collage](https://torusapps.com/collage/), with the app's screens, release notes and privacy X-ray.
+- **From GitHub:** the APK is attached to each release on the [Releases page](https://github.com/CustomGPTer/collage/releases).
+- **Needs:** Android 10 or later. **Works on:** phones, tablets, foldables.
+- **Updates:** the free [Torus Apps](https://torusapps.com/torusapps/) app installs every Torus app and keeps them up to date.
+
+## Privacy
+
+| Adverts | Trackers | Internet access |
+| :---: | :---: | :---: |
+| None | None | No |
+
+Full details: [privacy policy](https://torusapps.com/privacy/) and [terms of use](https://torusapps.com/terms/).
+
+---
+
+Collage is developed by Jonathan Jackson and is one of the free Android apps at [Torus Apps](https://torusapps.com/), all with no adverts and no tracking. Questions: [hello@torusapps.com](mailto:hello@torusapps.com).
